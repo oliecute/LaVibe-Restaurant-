@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LaVibe Restaurant | Love on Every Plate</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Poppins", sans-serif; }
+    body { background: #fffaf5; color: #333; }
+    header {
+      background: linear-gradient(135deg, #ff8c00, #ff3c6d);
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+    header h1 { font-size: 3rem; margin-bottom: 10px; }
+    header p { font-size: 1.2rem; max-width: 600px; margin: auto; }
+    header a {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 24px;
+      background: white;
+      color: #ff3c6d;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    header a:hover { background: #ff3c6d; color: white; }
+
+    section { padding: 60px 20px; max-width: 1000px; margin: auto; }
+    h2 { text-align: center; font-size: 2rem; margin-bottom: 20px; color: #ff3c6d; }
+
+    .about { text-align: center; }
+    .about p { max-width: 700px; margin: 10px auto; line-height: 1.7; }
+
+    .menu { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 40px; }
+    .menu-item {
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+    .menu-item:hover { transform: scale(1.05); }
+    .menu-item img { width: 100%; border-radius: 15px; }
+    .menu-item h3 { margin-top: 10px; color: #ff3c6d; }
+
+    .testimonials {
+      background: #fffbf8;
+      border-radius: 20px;
+      padding: 40px;
+      margin-top: 60px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+    .testimonial {
+      text-align: center;
+      font-style: italic;
+      margin: 20px 0;
+    }
+
+    footer {
+      background: #ff3c6d;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+    }
+    footer a { color: #ffe6f0; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>LaVibe Restaurant</h1>
+    <p>Where every dish is made with passion, color, and a sprinkle of love ❤️</p>
+    <a href="#menu">Explore Our Menu</a>
+  </header>
+
+  <section class="about">
+    <h2>Our Story</h2>
+    <p>At LaVibe, food isn’t just what we serve — it’s what we *feel*. From the warmth of our kitchen to the color on your plate, we believe every bite should make you smile. Fresh ingredients, family recipes, and a lot of heart — that’s our secret.</p>
+  </section>
+
+  <section id="menu">
+    <h2>Menu Highlights</h2>
+    <div class="menu">
+      <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1606755962773-0a2ac74a3b68" alt="Pasta Love" />
+        <h3>Creamy Love Pasta</h3>
+        <p>Rich cream sauce, parmesan, and love in every bite.</p>
+      </div>
+      <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1600891963933-960a0fef349b" alt="Gourmet Burger" />
+        <h3>Signature Burger</h3>
+        <p>Juicy, flavorful, and grilled to perfection.</p>
+      </div>
+      <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1572158566187-645fb0183497" alt="Dessert Bliss" />
+        <h3>Sweet Bliss</h3>
+        <p>Because no meal is complete without a little sweetness.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <h2>What Our Guests Say</h2>
+    <div class="testimonial">“The best dining experience in town! Every bite was pure happiness.” – Mia</div>
+    <div class="testimonial">“Beautiful atmosphere, delicious food, and lovely people!” – Thabo</div>
+  </section>
+
+  <footer>
+    <p>📍 123 Flavor Street, Cape Town | ☎️ (021) 555-1234</p>
+    <p>Follow us on <a href="#">Instagram</a> & <a href="#">Facebook</a></p>
+  </footer>
+</body>
+</html>
